@@ -1,0 +1,2 @@
+TOKEN = "8505843561:AAGssO50hlgjMdm-sCqPLOhBcn9oUTkBmus"
+DATABASE = ""
